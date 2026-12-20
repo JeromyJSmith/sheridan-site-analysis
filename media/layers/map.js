@@ -7,6 +7,7 @@ const map=L.map('site-map',{scrollWheelZoom:false}).setView([39.644,-105.025],13
 const street=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);
 const imagery=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Esri, Maxar, Earthstar Geographics and GIS user community'});
 L.control.layers({'Street map':street,'Aerial imagery':imagery},null,{position:'topright'}).addTo(map);
+document.querySelector('#fort-logan-map').addEventListener('click',()=>{map.setView([39.6478751,-105.0487807],15);if(!window.fortLoganMarker){window.fortLoganMarker=L.circleMarker([39.6478751,-105.0487807],{radius:8,color:'#fff',weight:3,fillColor:'#9c3a21',fillOpacity:1}).addTo(map).bindPopup('Fort Logan National Cemetery: approximate geocoded location of the VA-listed address. This marker does not show the cemetery boundary or identify a planting location.')}window.fortLoganMarker.openPopup()});
 const paneOrder={heat:410,slope:420,flood:430,soils:440,parks:450,parcels:460,utility:465,waterways:470,city:480};
 for(const [k,z] of Object.entries(paneOrder)){map.createPane(k);map.getPane(k).style.zIndex=z;if(['heat','slope'].includes(k))map.getPane(k).style.pointerEvents='none'}
 const layers={},records={};
