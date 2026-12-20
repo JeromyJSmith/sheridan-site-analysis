@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-Roots in Sheridan | Join DoubleAught’s urban forestry proposal</title>
+<title>Roots in Sheridan | Join DoubleAught’s urban forestry proposal</title>
 <meta name="description" content="Jeromy Smith is looking for a municipal forestry firm and specialists to build Sheridan’s 30-year tree plan. Explore three LiDAR surveys, the roles and proposal schedule.">
 <link rel="icon" href="data:,">
 <style>
@@ -60,17 +60,33 @@ footer{padding:22px 0;color:#496253;letter-spacing:0}
 .reply{max-width:850px}.reply p{font-size:19px}
 @media(max-width:850px){.split,.gallery{grid-template-columns:1fr;gap:32px}.grid{grid-template-columns:1fr 1fr}.hero,section{padding:46px 0}nav{gap:14px}nav a:nth-child(3){display:none}.gallery img{aspect-ratio:1.35}}
 @media(max-width:550px){.grid{grid-template-columns:1fr;gap:22px}nav a:nth-child(2){display:none}.brand{font-size:19px}nav a{font-size:13px}.hero{padding-top:35px}h1{font-size:46px}.tag{font-size:11px}.tabs button{padding:11px 13px}.actions{gap:15px}body{font-size:16px}figcaption{align-items:start}.row{flex-wrap:wrap}footer{font-size:11px}}
+
+/* Keep text readable in both light and dark sections. */
+main {color:var(--ink)}
+main section:not(#sheridan):not(#reply) p, main section:not(#sheridan):not(#reply) li {color:var(--ink)}
+main section:not(#sheridan):not(#reply) .tag {color:#315e46}
+.dark, .dark h2, .dark h3, .dark p, .dark li, .dark summary, .dark figcaption {color:#f5f5ec}
+.dark .tag {color:var(--lime)}
+.navlinks{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.deadline{margin-top:22px;padding-left:14px;border-left:3px solid var(--lime)}
+.requirements-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;padding:0;margin:28px 0;list-style:none;counter-reset:req}
+.requirements-list li{counter-increment:req;position:relative;padding:15px 16px 15px 52px;border:1px solid #b6c9b8;border-radius:8px;background:#fff;line-height:1.55}
+.requirements-list li:before{content:counter(req);position:absolute;left:15px;top:14px;display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#16382b;color:#fff;font-weight:700;font-size:13px}
+.notice{background:#e5eddf;border-left:4px solid #365f48;padding:20px 24px;margin:25px 0}.notice p{margin-top:10px}.map-notice{border-left:3px solid var(--lime);padding-left:14px}
+#requirements details{border-top:1px solid #b6c9b8}#requirements details:last-child{border-bottom:1px solid #b6c9b8}#requirements summary{font-size:17px;padding:16px 0}.details-body{max-width:78ch;padding:0 0 18px}.details-body li{margin:8px 0}.details-body p{font-size:16px}
+@media(max-width:850px){nav{align-items:flex-start;flex-wrap:wrap}.navlinks{width:100%;gap:10px 20px}nav a:nth-child(3){display:inline}}
+@media(max-width:550px){.navlinks{gap:8px 15px}nav a:nth-child(2){display:inline}.requirements-list{grid-template-columns:1fr}.reply p{font-size:17px}.legend{flex-wrap:wrap}.scale{min-width:80px}}
 </style>
 <header id="top"><div class="wrap">
-<nav><a class="brand" href="#top"><span class="mark"></span>DoubleAught</a><a href="#work">Project views</a><a href="#sheridan">LiDAR map</a><a href="#team">Partner with me ↘</a></nav>
+<nav aria-label="Main navigation"><a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>DoubleAught</a><div class="navlinks"><a href="#requirements">Requirements</a><a href="#team">Team roles</a><a href="#sheridan">Map</a><a href="#reply">Respond</a></div></nav>
 <div class="hero split">
 <div><div class="tag">Jeromy Smith &nbsp; / &nbsp; Sheridan, Colorado</div>
 <h1>Where does Sheridan need shade most?</h1>
-<p>I heard about this RFP through a friend who knows someone at the City of Sheridan. What caught my attention was how much of the groundwork I’d already done.</p>
-<p>I’ve compared three LiDAR surveys, mapped individual tree crowns and estimated where canopy grew or disappeared. Now I’m looking for a municipal forestry firm and field specialists to help turn that work into Sheridan’s first 30-year urban forestry plan.</p>
-<div class="actions"><a class="cta" href="#team">See the roles ↓</a><a href="#reply">How to respond</a></div></div>
+<p>Sheridan is developing its first Urban Forestry Management Plan to protect existing trees, expand canopy, and guide long-term investment.</p>
+<p>This project brings together urban forestry, community planning, GIS, and 3D site analysis to help the City make informed decisions about its urban forest.</p>
+<p class="deadline"><strong>Proposal due December 28, 2026 · 4 p.m. Mountain Time</strong><br>Seeking an experienced municipal forestry lead and project specialists.</p><div class="actions"><a class="cta" href="#requirements">See requirements ↓</a><a href="#team">Explore team roles</a></div></div>
 <figure><video controls playsinline preload="metadata" poster="media/forest.jpg" src="media/forest.mp4" aria-label="Wooded site model with several analysis filters" aria-describedby="description"></video>
-<figcaption><span>Wooded site · 3D model walkthrough</span><span>01:07 · Silent</span></figcaption>
+<figcaption><span>3D demonstration at a separate site · not Sheridan</span><span>01:07 · Silent</span></figcaption>
 <details><summary>What to watch for</summary><p id="description">The camera moves from above the tree crowns down to a path. Different colors separate individual crowns, then a continuous color ramp reveals height differences. Later views isolate buildings and vegetation before the scene returns to natural color. This is a demonstration site, separate from the Sheridan map below.</p><p><a href="media/forest.mp4">Open the MP4 directly</a></p></details>
 </figure></div></div></header>
 <main>
@@ -85,6 +101,25 @@ footer{padding:22px 0;color:#496253;letter-spacing:0}
 </div>
 <details><summary>How to read these numbers</summary><p>The 9.9% figure comes from the City’s November 2026 RFP, which cites TreeCanopy.US. My analysis covers a wider area. Differences in survey coverage, sampling and terrain estimates can affect apparent growth. The map below shows only the 2020 survey. The team would need current observations before recommending treatment.</p></details>
 </section>
+<section class="wrap" id="requirements" aria-labelledby="requirements-title">
+<div class="tag">City of Sheridan &nbsp; / &nbsp; CDD-26-03</div><h2 id="requirements-title">What the City requires</h2>
+<p>The six qualifications below are pass or fail. The respondent must meet each one to advance to scoring.</p>
+<ol class="requirements-list">
+<li><strong>Certified arborist.</strong> Employ or designate at least one full-time ISA Certified Arborist assigned to the project.</li>
+<li><strong>Municipal plan experience.</strong> Demonstrate at least five years of professional experience developing municipal urban forestry management plans.</li>
+<li><strong>Colorado knowledge.</strong> Demonstrate direct working knowledge of Front Range urban forestry, emerald ash borer, mountain pine beetle and Colorado State Forest Service standards.</li>
+<li><strong>GIS delivery.</strong> Show proficiency collecting and delivering spatial data compatible with Esri ArcGIS and municipal GIS systems.</li>
+<li><strong>Community and policy.</strong> Show experience facilitating public outreach and translating community input into municipal policy and code recommendations.</li>
+<li><strong>Insurance and indemnification.</strong> Meet or agree to the provisions in the City’s Professional Services Agreement.</li>
+</ol>
+<div class="notice"><h3>Can the arborist live outside Colorado?</h3><p>The supplied RFP does not require the arborist to live in Colorado. It says the respondent must employ or designate a full-time ISA Certified Arborist. The City has not confirmed whether a particular subcontract arrangement satisfies that requirement or how it interprets “full-time.” The RFP also does not explain whether a subcontractor’s experience alone satisfies the respondent’s five-year requirement.</p></div>
+<details><summary>What must be submitted</summary><div class="details-body"><p>By December 28, 2026 at 4 p.m. Mountain Time, upload two PDFs through <a href="https://www.bidnetdirect.com/">BidNet Direct</a>. One contains the combined technical qualifications. The other contains the cost proposal and rate schedule. Paper, fax and email submissions are not accepted.</p>
+<ul><li>A signed cover letter, maximum one page, with project understanding, the active schedule commitment and primary contact details.</li><li>One-page résumés for the project manager, lead urban forester/ISA Certified Arborist, GIS specialist and policy/code planner.</li><li>An itemized statement addressing all six qualifications above.</li><li>A technical approach of no more than 12 pages, with required methods, schedule, quality assurance and up to three comparable municipal plans from the past five years with client references.</li><li>Proposed subconsultants, their roles, and selection and oversight. Include a one-page commitment letter from each minority-, women- or veteran-owned subconsultant, if included.</li><li>Hourly rates, estimated hours and a not-to-exceed fee for each of tasks 3.1, 3.2 and 3.3, plus reimbursable expenses.</li><li>Requested redlines to the City’s agreement or the statement “No Exceptions Requested.” Disclose existing or potential conflicts of interest.</li></ul>
+<p>The cover letter must confirm the February 2027 to January 2028 active schedule, list the primary contact’s name, title, address, email and telephone, and be signed by someone authorized to bind the firm. The 12-page limit excludes the cover letter, résumés, threshold statement, cost proposal and agreement redlines.</p>
+<p>The technical approach must address CSFS standards, Colorado forestry water-quality best practices, Tree City USA criteria, canopy and land cover, both named pests, wildfire-interface risk, urban wood utilization, tree policies, public engagement, reaching diverse, multilingual and lower-income households, quality assurance, milestones and innovative strategies. The references require the client’s name, title, phone, email and address.</p></div></details>
+<details><summary>Required work after award</summary><div class="details-body"><p>The plan must address a 30-year vision with 5-to-7-year implementation milestones, maintenance schedules, planting priorities and municipal budget integration. The consultant supports the survey and April 21 open house, incorporates public feedback, drafts tree protection and planting standards, and presents the plan to the Planning Commission and City Council. The RFP targets final adoption by January 10, 2028. Groundwork Denver is separately contracted to lead survey deployment and host the event.</p></div></details>
+<details><summary>Source and communication rules</summary><div class="details-body"><p>This summary uses the November 23, 2026 RFP, sections 1 and 4–8. The grant scope, City agreement, BidNet answers and addenda have not been verified here. An active BidNet account is required and respondents must monitor official notices.</p><p>All solicitation inquiries must go through BidNet Direct. The stated deadline for written questions was December 9, 2026. The RFP prohibits contact with City Council members, Planning Commissioners and City staff about this solicitation before award. It says the City owns contract work products and limits portfolio use without written permission. It also states that submission affirms its gifts provision and waives specified protest and remedy rights. See section 5 of the RFP for the full language.</p><p>An out-of-state company may need authority to transact business in Colorado depending on its activities. See the <a href="https://www.sos.state.co.us/pubs/business/FAQs/foreigns.html">Colorado Secretary of State’s guidance</a>.</p></div></details>
+</section>
 <section class="wrap" id="work">
 <div class="tag">01 &nbsp; / &nbsp; Selected work</div><h2>Five ways to read a site</h2>
 <p>Choose a view to see what I can flag at my desk and what I’d ask a partner to check on the ground.</p>
@@ -96,7 +131,7 @@ footer{padding:22px 0;color:#496253;letter-spacing:0}
 </section>
 <div class="dark"><section class="wrap split" id="sheridan">
 <div><div class="tag">02 &nbsp; / &nbsp; Sheridan area, Colorado</div><h2>Try the height map</h2>
-<p>I used 2020 USGS and DRCOG LiDAR to estimate how far the top of each feature sits above the ground. Each square represents 3 × 3 metres. Select a spot to read its height band.</p>
+<p>I used 2020 USGS and DRCOG LiDAR to estimate how far the top of each feature sits above the ground. Each square represents 3 × 3 metres. Select a spot to read its height band.</p><p class="map-notice"><strong>Study area extends beyond Sheridan.</strong> City limits and landmarks are not shown. The map is a historical screening tool, not a boundary map.</p>
 <p>Look for dark rectangles beside irregular clusters. A roof and a tree can reach the same height. I’d compare both with recent aerial imagery and building footprints, then send uncertain locations to the field team.</p>
 <details><summary>How I made this map</summary><p>The 4.5 km square spans land inside and outside Sheridan. I subtracted the mean ground elevation from the highest eligible return in each cell. Some ground values were interpolated over gaps up to 30 m. Gray indicates missing data. This historical screen cannot establish a current tree count, canopy percentage, species or condition.</p></details>
 </div>
@@ -122,7 +157,7 @@ footer{padding:22px 0;color:#496253;letter-spacing:0}
 <p>The respondent needs at least five years developing municipal urban forestry management plans and must employ or designate a full-time ISA Certified Arborist for this work.</p>
 <p>On Bear Creek, for example, I’d bring the separate tree inventory and resident feedback into the same map. I need partners who can tell me whether a promising spot should be planted, protected or kept clear for maintenance.</p>
 </div><div class="roles">
-<article><h3>Lead urban forester and ISA Certified Arborist</h3><p>Verify species, tree health and pest signs. Bring Front Range experience with emerald ash borer, mountain pine beetle, wildfire risk and Colorado State Forest Service standards.</p></article>
+<article><h3>Lead urban forester and ISA Certified Arborist</h3><p>Assess species, tree health and pest risks. The RFP does not require the arborist to reside in Colorado. The respondent must demonstrate direct working knowledge of Front Range forestry, emerald ash borer, mountain pine beetle and Colorado State Forest Service standards.</p></article>
 <article><h3>Municipal GIS and field specialist</h3><p>Check map accuracy with field observations and GNSS, document uncertainty and verify that City staff can use the final layers in Esri ArcGIS.</p></article>
 <article><h3>Policy and code planner</h3><p>Turn public input into enforceable tree protection and construction rules. Help connect canopy goals to permits, inspections and staffing.</p></article>
 <article><h3>Municipal project manager</h3><p>Lead the City relationship, coordinate community engagement with Groundwork Denver and guide the plan through public review and adoption.</p></article>
@@ -135,11 +170,11 @@ footer{padding:22px 0;color:#496253;letter-spacing:0}
 <article><h3>February through May 2027</h3><p>The RFP schedules a February 9 start. Groundwork Denver leads the February 15–May 15 survey rollout and hosts the April 21 open house. We’d help design the survey, prepare accessible maps and ask residents to mark places where they need shade.</p></article>
 <article><h3>Through January 10, 2028</h3><p>We’d compare protecting existing trees with new planting, identify who can maintain each site and price the options. We’d show how resident input changed the plan and take it through Planning Commission and City Council review for adoption.</p></article>
 </div>
-<details><summary>What a lead firm should be ready to discuss</summary><p>Alongside the five-year experience requirement and full-time arborist, the City asks for Front Range forestry expertise, municipal ArcGIS delivery, experience turning outreach into policy, and agreement to its insurance and indemnification requirements. Please identify any gaps so we can decide together whether to pursue the bid.</p></details>
+<p>Review the <a href="#requirements">City’s six qualifications and submission requirements</a> before deciding whether to pursue the bid.</p>
 <details><summary>Other ways to contribute</summary><p>I’d welcome partners with experience in riparian habitat, wildfire risk, urban wood reuse or supervised workforce training. One idea is to have trainees record field observations and follow them through review with a forester into a maintenance plan. A separate 3D site pilot is also worth discussing if you have an authorized location and a decision you want to test.</p></details>
 </section>
 <div class="dark"><section class="wrap" id="reply"><div class="reply"><div class="tag">06 &nbsp; / &nbsp; Jeromy Smith · DoubleAught</div><h2>What part would you lead?</h2>
-<p>Please reply to the person who sent you this page as soon as you can. Tell me which role fits, when you’re available, any conflicts and one municipal project where your work changed a decision. Please include a one-page résumé.</p>
+<p>To discuss joining the team, contact Jeromy Smith through the person or channel that shared this page. Share your role, availability, any conflicts and one relevant municipal project. Include a one-page résumé.</p>
 <p>If your firm can lead, please name the full-time ISA Certified Arborist you’d assign and share up to three comparable municipal forestry plans completed in the past five years. A link and a short description of your role are enough for a first conversation.</p>
 <p><strong>The RFP lists December 28, 2026, at 4 p.m. Mountain Time as the proposal deadline.</strong> That’s the deadline for the full bid, so please get in touch before then. The lead firm should check <a href="https://www.bidnetdirect.com/">BidNet Direct</a> for CDD-26-03 and any addenda. Please don’t contact City staff or officials about this bid.</p>
 <div class="actions"><a class="cta" href="media/Sheridan-Forestry-Partnership.pdf" download="Sheridan-Forestry-Partnership.pdf">Download the two-page brief ↓</a><a href="#top">Back to the video ↑</a></div>
