@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site analysis for Roots in Sheridan | DoubleAught</title>
+<meta name="description" content="Explore Jeromy Smith’s 3D site analysis, Sheridan-area LiDAR and the urban forestry partnership DoubleAught is building.">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{--pine:#102822;--lime:#d0f88a;--paper:#f5f5ec;--rule:#ccd4ca;--ink:#172e27}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,.dark{background:var(--pine);color:var(--paper)}
+.wrap{width:min(1190px,90%);margin:auto}
+nav,.row,.legend,figcaption,.actions{display:flex;align-items:center;justify-content:space-between;gap:18px}
+nav{padding:23px 0;border-bottom:1px solid #ffffff35}
+nav a,.actions a{font-size:14px;font-weight:600}
+a{color:inherit;text-underline-offset:5px}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.brand{font-size:21px;font-weight:750;letter-spacing:-1px;margin-right:auto;display:flex;align-items:center;gap:10px}
+.mark{width:33px;height:22px;background:radial-gradient(circle at 33% 50%,transparent 7px,var(--lime) 8px 10px,transparent 11px),radial-gradient(circle at 67% 50%,transparent 7px,var(--lime) 8px 10px,transparent 11px)}
+.split{display:grid;grid-template-columns: .88fr 1.12fr;align-items:center;gap:6%}
+section,.hero{padding:76px 0}
+.hero{padding:60px 0 68px}
+small,.tag,figcaption,.legend,footer{font:600 12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.06em}
+.tag{text-transform:uppercase;color:#3c6e55}
+header .tag,.dark .tag,nav a:last-child{color:var(--lime)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.046em;margin:18px 0 22px}
+h1{font-size:clamp(48px,5.35vw,79px)}h2{font-size:clamp(38px,4vw,59px)}
+h3{font-size:21px;line-height:1.22;letter-spacing:-.03em}
+p+p{margin-top:15px}
+header p,.dark p{color:#dae4dd}
+.actions{margin-top:28px;justify-content:flex-start;flex-wrap:wrap}
+.cta,button{border-radius:32px;padding:12px 19px;cursor:pointer;border:1px solid transparent;text-decoration:none;font-weight:600;font-size:14px}
+.cta{background:var(--lime);color:var(--pine)}
+video,img{display:block;width:100%;border-radius:9px}
+video{background:#090d11;aspect-ratio:678/480;object-fit:contain}
+figcaption{margin-top:12px;letter-spacing:0;font-weight:400;font-size:13px}
+summary{cursor:pointer;font-size:14px;font-weight:600;padding:12px 0}details p{font-size:15px}
+section+section{border-top:1px solid var(--rule)}
+.tabs{display:flex;flex-wrap:wrap;gap:7px;margin:24px 0}
+button{background:none;border-color:#99ad9f;color:inherit;font:600 14px/1.25 system-ui}
+button[aria-pressed=true],button:hover{background:var(--pine);color:white}
+:focus-visible{outline:3px solid #ec923f;outline-offset:4px}
+.gallery{display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:5%}
+.gallery img{background:#0c1019;aspect-ratio:1.7;object-fit:contain}
+.gallery h3{font:normal 33px/1.12 Georgia;letter-spacing:-.03em;margin:14px 0}
+.gallery div a{display:inline-block;margin-top:20px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 38px;margin-top:34px}
+.grid article{border-top:1px solid var(--rule);padding-top:16px}
+.grid p,.roles p{font-size:16px;margin-top:10px}
+#map{display:block;width:100%;aspect-ratio:1;cursor:crosshair;border-radius:6px}
+.legend{font-size:11px;margin-top:12px;gap:5px}
+.scale{background:linear-gradient(90deg,#f4f1e4,#9fbea7,#539586,#226a6c,#0b273d);height:10px;flex:1;border:1px solid #ffffff40}
+output{display:block;margin-top:12px;padding:12px 15px;background:#203d34;font:14px/1.5 ui-monospace,monospace;color:var(--lime)}
+.roles article{border-bottom:1px solid var(--rule);padding:19px 0}
+.roles article:first-child{padding-top:0}
+#team{align-items:start}
+footer{padding:22px 0;color:#496253;letter-spacing:0}
+.reply{max-width:850px}.reply p{font-size:19px}
+@media(max-width:850px){.split,.gallery{grid-template-columns:1fr;gap:32px}.grid{grid-template-columns:1fr 1fr}.hero,section{padding:46px 0}nav{gap:14px}nav a:nth-child(3){display:none}.gallery img{aspect-ratio:1.35}}
+@media(max-width:550px){.grid{grid-template-columns:1fr;gap:22px}nav a:nth-child(2){display:none}.brand{font-size:19px}nav a{font-size:13px}.hero{padding-top:35px}h1{font-size:46px}.tag{font-size:11px}.tabs button{padding:11px 13px}.actions{gap:15px}body{font-size:16px}figcaption{align-items:start}.row{flex-wrap:wrap}footer{font-size:11px}}
+</style>
+<header id="top"><div class="wrap">
+<nav><a class="brand" href="#top"><span class="mark"></span>DoubleAught</a><a href="#work">Project views</a><a href="#sheridan">LiDAR map</a><a href="#team">Partner with me ↘</a></nav>
+<div class="hero split">
+<div><div class="tag">Jeromy Smith &nbsp; / &nbsp; Spatial analysis</div>
+<h1>What can we learn before a site visit?</h1>
+<p>I build 3D models and maps that help a field crew decide where to look first. For Sheridan, Colorado, I want to pair that work with people who know how to protect existing trees and keep new ones alive.</p>
+<div class="actions"><a class="cta" href="#work">Explore my work ↓</a><a href="#team">Who I’m looking for</a></div></div>
+<figure><video controls playsinline preload="metadata" poster="media/forest.jpg" src="media/forest.mp4" aria-label="Wooded site model with several analysis filters" aria-describedby="description"></video>
+<figcaption><span>Wooded site · 3D model walkthrough</span><span>01:07 · Silent</span></figcaption>
+<details><summary>What to watch for</summary><p id="description">The camera moves from above the tree crowns down to a path. Different colors separate individual crowns, then a continuous color ramp reveals height differences. Later views isolate buildings and vegetation before the scene returns to natural color. This is a demonstration site, separate from the Sheridan map below.</p><p><a href="media/forest.mp4">Open the MP4 directly</a></p></details>
+</figure></div></div></header>
+<main>
+<section class="wrap" id="work">
+<div class="tag">01 &nbsp; / &nbsp; Selected work</div><h2>Five ways to read a site</h2>
+<p>Choose a view to see what I can flag at my desk and what I’d ask a partner to check on the ground.</p>
+<div class="tabs" id="tabs"></div>
+<div class="gallery"><a href="media/cover.jpg" id="full" target="_blank" rel="noopener"><img id="photo" src="media/cover.jpg" alt="Land cover overlay showing green open space, roads and red roofs"></a>
+<div aria-live="polite"><small id="counter">01 / 05</small><h3 id="question">Where is there room for shade?</h3>
+<p id="answer">I separate roofs, pavement and vegetation to find open areas near paths. I’d ask a local planner to check ownership, buried utilities and access before calling any of them planting sites.</p>
+<a id="large" href="media/cover.jpg" target="_blank" rel="noopener">View full image ↗</a></div></div>
+</section>
+<div class="dark"><section class="wrap split" id="sheridan">
+<div><div class="tag">02 &nbsp; / &nbsp; Sheridan area, Colorado</div><h2>Try the height map</h2>
+<p>I used 2020 USGS and DRCOG LiDAR to estimate how far the top of each feature sits above the ground. Each square represents 3 × 3 metres. Select a spot to read its height band.</p>
+<p>Look for dark rectangles beside irregular clusters. A roof and a tree can reach the same height. I’d compare both with recent aerial imagery and building footprints, then send uncertain locations to the field team.</p>
+<details><summary>How I made this map</summary><p>The 4.5 km square spans land inside and outside Sheridan. I subtracted the mean ground elevation from the highest eligible return in each cell. Some ground values were interpolated over gaps up to 30 m. Gray indicates missing data. This historical screen cannot establish a current tree count, canopy percentage, species or condition.</p></details>
+</div>
+<figure><canvas id="map" tabindex="0" width="1500" height="1500" aria-label="Sheridan historical height screen. Click, tap or use arrow keys to sample."></canvas>
+<div class="legend"><span>Under 0.5 m</span><span class="scale"></span><span>15 m and up</span></div>
+<output id="sample" aria-live="polite">Tap the map or use arrow keys to inspect a cell.</output>
+<figcaption>North up · 2020 height estimates <a href="media/sheridan.png">Open map ↗</a></figcaption></figure>
+</section></div>
+<section class="wrap" id="capabilities"><div class="tag">03 &nbsp; / &nbsp; What I bring</div>
+<h2>From imagery to a field plan</h2>
+<p>With the right source files, I can bring the following work into one project. I’ll document the date, resolution and limits of each layer so we can decide what needs a closer look.</p>
+<div class="grid">
+<article><h3>Drone and 360° imagery</h3><p>I can organize aerial passes, 360° drone panoramas and ground-level camera tours into a map of viewpoints. With overlapping frames and control points, I can reconstruct terrain and compare clearances, sightlines and site access.</p></article>
+<article><h3>GIS and parcel context</h3><p>I can align parcels, trails, rights-of-way, utilities, floodplains and existing tree inventories. I can flag boundary conflicts and prepare a field map with stable IDs, photo links and questions for each stop.</p></article>
+<article><h3>LiDAR and terrain</h3><p>I can separate ground from elevated features, derive contours and slope, and screen for depressions and runoff paths. A field crew can check culverts, surface changes and obstacles the terrain model misses.</p></article>
+<article><h3>Satellite and aerial change</h3><p>I can compare imagery from similar seasons, calculate vegetation indices from compatible spectral bands and highlight changes in canopy or pavement. I’d check shadows and image alignment before interpreting a change.</p></article>
+<article><h3>Shade and design options</h3><p>I can model sun and shadow at different hours, compare planting layouts and bring reviewed geometry into CAD. For a walking route, I’d show where existing trees already help and where new shade could reach pedestrians.</p></article>
+<article><h3>Budgets and handoff</h3><p>I can connect each proposed action to its cost, maintenance needs and responsible party. A shared map, data dictionary and budget comparison give staff a way to trace a recommendation back to the evidence.</p></article>
+</div></section>
+<section class="wrap split" id="team"><div><div class="tag">04 &nbsp; / &nbsp; Roots in Sheridan · CDD-26-03</div>
+<h2>Who I’m looking for</h2>
+<p>I’m looking for an experienced municipal forestry firm to lead the proposal for Sheridan’s first 30-year urban forestry management plan. I’d take on spatial analysis, site visualization and cost modeling.</p>
+<p>The respondent needs at least five years developing municipal urban forestry management plans and must employ or designate a full-time ISA Certified Arborist for this work.</p>
+<p>On Bear Creek, for example, I’d bring the separate tree inventory and resident feedback into the same map. I need partners who can tell me whether a promising spot should be planted, protected or kept clear for maintenance.</p>
+</div><div class="roles">
+<article><h3>Lead urban forester and ISA Certified Arborist</h3><p>Verify species, tree health and pest signs. Bring Front Range experience with emerald ash borer, mountain pine beetle, wildfire risk and Colorado State Forest Service standards.</p></article>
+<article><h3>Municipal GIS and field specialist</h3><p>Check map accuracy with field observations and GNSS, document uncertainty and verify that City staff can use the final layers in Esri ArcGIS.</p></article>
+<article><h3>Policy and code planner</h3><p>Turn public input into enforceable tree protection and construction rules. Help connect canopy goals to permits, inspections and staffing.</p></article>
+<article><h3>Municipal project manager</h3><p>Lead the City relationship, coordinate community engagement with Groundwork Denver and guide the plan through public review and adoption.</p></article>
+</div></section>
+<div class="dark"><section class="wrap"><div class="reply"><div class="tag">05 &nbsp; / &nbsp; Contact Jeromy Smith at DoubleAught</div><h2>What part would you lead?</h2>
+<p>Reply to the person who shared this page with your role, availability and one municipal project where your work changed a decision. A one-page résumé is helpful. If your firm can lead, please include your proposed arborist and relevant planning experience.</p>
+<p>The City’s proposal deadline is December 28, 2026, at 4 p.m. Mountain Time. Work depends on award and is scheduled from February 9, 2027, through January 10, 2028. Please direct questions to the sender and avoid contacting City officials about this bid.</p>
+<div class="actions"><a class="cta" href="#top">Back to the video ↑</a></div>
+</div></section></div>
+</main>
+<footer class="wrap row"><span>DoubleAught · Independent teaming invitation</span><span>Site analysis by Jeromy Smith</span></footer>
+<script>
+const views=[
+ ['Land cover','cover',document.querySelector('#photo').alt,document.querySelector('#question').textContent,document.querySelector('#answer').textContent],
+ ['Tree crowns','crowns','Individual crown candidates marked in different colors','Which crowns need a closer look?','I can separate likely crowns and assign each a location for field review. Where neighboring crowns overlap, a forester can check whether the model has combined two trees or split one into several.'],
+ ['Vertical structure','height','Orange features rising above a gray terrain model','What stands above the ground?','I can isolate elevated features from a terrain model and look for gaps in a line of trees. Before recommending a replacement, I’d compare the location with current imagery and the inventory.'],
+ ['Runoff paths','flow','Detailed terrain view with potential flow paths in orange','Where could runoff affect a planting?','I can highlight likely paths of surface water and prepare inspection points. The orange traces are screening results. Field evidence and drainage infrastructure are needed to assess actual flood or erosion risk.'],
+ ['Corridor','corridor','An overview of modeled flow paths along a green corridor','Which stops belong on the same visit?','Zooming out connects isolated questions along a corridor. I’d group stops by access, compare them with riparian habitat and ask a field specialist where flood maintenance or water quality limits the options.']
+]
+const el=id=>document.getElementById(id)
+views.forEach(([label,file,alt,title,body],i)=>{
+ const b=document.createElement('button')
+ b.textContent=label
+ b.setAttribute('aria-pressed',i===0)
+ b.onclick=()=>{
+  for(const btn of el('tabs').children)btn.setAttribute('aria-pressed',btn===b)
+  el('photo').src=el('full').href=el('large').href='media/'+file+'.jpg'
+  el('photo').alt=alt
+  el('counter').textContent='0'+(i+1)+' / 05'
+  el('question').textContent=title
+  el('answer').textContent=body
+ }
+ el('tabs').append(b)
+})
+const map=el('map'),ctx=map.getContext('2d'),raster=new Image()
+const bands={'#f4f1e4':'Under 0.5 m','#d5dcc9':'0.5–1.5 m','#9fbea7':'1.5–3 m','#539586':'3–6 m','#226a6c':'6–10 m','#0f424f':'10–15 m','#0b273d':'15 m or more','#c7cacf':'No data'}
+let x=750,y=750
+function inspect(){
+ ctx.drawImage(raster,0,0)
+ const rgb=ctx.getImageData(x,y,1,1).data
+ const code='#'+[...rgb.slice(0,3)].map(n=>n.toString(16).padStart(2,'0')).join('')
+ el('sample').textContent='Row '+(y+1)+' · Column '+(x+1)+' · '+(bands[code]||'Unknown')
+ ctx.beginPath();ctx.arc(x,y,24,0,Math.PI*2)
+ ctx.lineWidth=12;ctx.strokeStyle='#fff';ctx.stroke()
+ ctx.lineWidth=7;ctx.strokeStyle='#b12b0b';ctx.stroke()
+}
+raster.onload=()=>{
+ ctx.drawImage(raster,0,0)
+ map.onclick=e=>{
+  const b=map.getBoundingClientRect()
+  x=Math.max(0,Math.min(1499,Math.floor((e.clientX-b.left)*1500/b.width)))
+  y=Math.max(0,Math.min(1499,Math.floor((e.clientY-b.top)*1500/b.height)))
+  inspect()
+ }
+ map.onkeydown=e=>{
+  const delta={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key]
+  if(!delta)return
+  e.preventDefault()
+  x=Math.min(1499,Math.max(0,x+delta[0]));y=Math.min(1499,Math.max(0,y+delta[1]));inspect()
+ }
+}
+raster.src='media/sheridan.png'
+</script></html>
