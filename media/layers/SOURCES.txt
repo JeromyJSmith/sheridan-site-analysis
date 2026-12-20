@@ -1,0 +1,57 @@
+Sheridan planning map sources and limitations
+Retrieved December 20, 2026 UTC.
+
+Surface temperature: Landsat 9 Collection 2 Level-2 scene
+LC09_L2SP_033032_20260821_02_T1, acquired August 21, 2026 at 17:37 UTC.
+Planetary Computer STAC lwir11 and qa_pixel assets. Native thermal resolution
+is approximately 100 m. Values are land surface temperature, not air or
+current conditions. Scale DN * 0.00341802 + 149 kelvin, convert to F.
+QA_PIXEL bits 0-5 mask fill, dilated cloud, cirrus, cloud, shadow and snow.
+Nearest neighbor sampling into a 256 x 256 grid at geographic bbox
+[-105.05, 39.615, -104.98, 39.67]. A finer display grid adds no detail.
+Source crops and calculation script are retained on T7Blue under
+pointcloud-datasets/Sheridan-CDD-26-03/Surface-Temperature-2026.
+https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature
+
+Sheridan boundary and parcel owner information: Arapahoe County OpenDataService
+layers 3 and 0. 1,780 parcels intersect the county's Sheridan jurisdiction
+polygon. County records may change and do not grant site access.
+https://gis.arapahoegov.com/arcgis/rest/services/OpenDataService/MapServer
+
+Parks: Arapahoe County OpenDataService layer 5, within the surrounding bbox.
+Some parks are outside city limits.
+https://gis.arapahoegov.com/arcgis/rest/services/OpenDataService/MapServer/5
+
+Soils: USDA NRCS SSURGO soil map units. Generalized mapping, not a soil test.
+https://apps.geo.fpac.usda.gov/nrcs-geodata/rest/services/soils/cg_soils/MapServer/0
+
+Waterways: USGS National Hydrography Dataset layer 6. Mapped flowlines are
+not a storm drain network, a modeled water pathway, or a complete inventory.
+https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6
+
+Flood: FEMA National Flood Hazard Layer 28, features intersecting the bbox.
+This is not proof of absence of flooding. Flood study effective dates vary.
+https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28
+
+Slope: project terrain raster under staging/sheridan_terrain/
+sheridan_citywide_hd_v2. Its manifest says a 64x64 terrain grid was resampled
+to 512x512. Calculated with GDAL gdaldem slope in EPSG:6342 meter coordinates.
+Historical 2020 project LiDAR. Interpolation adds no real ground detail.
+Not a survey and not a water flow simulation.
+
+All overlays are preliminary. Underground utilities are not shown.
+Public and private locate procedures are required before digging.
+Leaflet v1.9.4 is distributed under its accompanying license.
+
+Utility providers by parcel: City of Sheridan public Parcels Utility Info
+feature service, 1,706 records retrieved December 20, 2026 UTC. Provider
+assignments are not an underground infrastructure map.
+https://services8.arcgis.com/l2tzdU7MS2RitdZd/arcgis/rest/services/Parcels_Utility_Info/FeatureServer/0
+
+Project creator attribution: Jeromy (Jero) Smith, Sheridan site analysis and
+separate demonstration-site video, unpublished working materials. The
+2008/2013/2020 LiDAR analysis is a historical model, not a verified census.
+Existing project inventory and methodology are kept in the Desktop project at
+Sheridan-Research/06-Inventory and the T7Blue Sheridan-CDD-26-03 folder.
+This line is a temporary citation placeholder pending the creator's preferred
+publication title and date.
